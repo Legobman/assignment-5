@@ -11,9 +11,9 @@ body{
     margin: 20px;
 }
 .repo{
-    flex: 0 0 calc(20% - 20px);
+    width: 15%;
+    box-sizing: border-box;
     border: 1px solid gray;
-    padding: 15pxx;
     border-radius: 8px;
     background-color: lightgray;
 }
